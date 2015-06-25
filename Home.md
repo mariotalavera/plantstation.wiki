@@ -1,6 +1,8 @@
-Welcome to the PlantStation wiki!
-
 # About
+Welcome to the PlantStation.  This project is all about having your plant talk to you.
+
+# Features
+
 
 # Price List, Equipment 
 * $ 0.05 - Photoresistor
