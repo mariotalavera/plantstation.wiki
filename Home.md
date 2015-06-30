@@ -5,10 +5,10 @@ Welcome to the PlantStation.  This project is all about having your plant talk t
 
 
 # Price List, Equipment 
-* $_0.05 - Photoresistor
-* $_1.41 - Hygrometer
-* $_1.84 - DHT11
-* $_1.77 - Probe Thermometer
+* $00.05 - Photoresistor
+* $01.41 - Hygrometer
+* $01.84 - DHT11
+* $01.77 - Probe Thermometer
 * $26.98 - Yun Shield
 * $16.00 - Arduino Mega
 
