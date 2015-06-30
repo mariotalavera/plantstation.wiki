@@ -11,5 +11,5 @@ Welcome to the PlantStation.  This project is all about having your plant talk t
 * $01.77 - Probe Thermometer
 * $26.98 - Yun Shield
 * $16.00 - Arduino Mega
-
-Total So far $48.05
+----------------------------
+* $48.05 - Total
